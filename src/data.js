@@ -1,3 +1,25 @@
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import './App.jsx';
+import './index.css';
+import {Hashrouter} from "react-router-dom"
+import Beranda from "./componnents/Beranda"
+import Tentang from "./components/Tentang"
+import Project from "./components/Project"
+import Kontak from "./components/Kontak"
+function App() {
+  return (
+    <>
+    <Hashrouter >
+      <Routes >
+       <Route path="/Beranda" components={Beranda}></Route>        
+          <Route path="/Tentang" components={Tentang}></Route>
+          <Route path="/Project" components={Project}></Route>
+          <Route path="/Kontak" components={Kontak}></Route>
+      </Routes>
+    </Hashrouter>
+    </>
+);
+}
 import HeroImage from "/assets/hero-img.webp";
 
 const Image = {
